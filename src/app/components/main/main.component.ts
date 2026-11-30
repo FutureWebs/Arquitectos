@@ -12,7 +12,7 @@ import { InfoDepto } from '../../models/info-depto';
 import { MediaPreloadService } from '../../services/media-preload.service';
 
 type AppState = 'INICIO' | 'NAVEGANDO_360' | 'ADENTRO';
-type Perspectiva = 'FRENTE' | 'DERECHA' | 'IZQUIERDA';
+type Perspectiva = 'FRENTE' | 'DERECHA' | 'IZQUIERDA' | 'DETRAS';
 
 interface VideoStep {
   video: string;
@@ -77,6 +77,10 @@ export class MainComponent {
     IZQUIERDA: {
       d: 'M47.0206 15.5108V49.5108L0.520599 42.0108L22.5206 682.011L121.021 738.011V766.511L136.021 760.011L173.021 780.511L325.521 692.511L344.521 18.5108L233.021 0.510803L169.521 11.0108L120.021 0.510803L47.0206 15.5108Z',
       x: 783, y: 162
+    },
+    DETRAS: {
+      d: 'M0.514542 26.5069L107.515 7.50693L217.515 26.5069V9.50693L261.515 0.506927L342.015 11.5069L317.515 721.007L231.015 766.507L22.5145 669.507L0.514542 26.5069Z',
+      x: 789, y: 151
     }
   };
 
@@ -159,13 +163,6 @@ export class MainComponent {
 
   constructor() {
 
-    effect(() => {
-      const pisos = this.edificioCompleto();
-      if (pisos.length > 0 && !this.pisoActual()) {
-        const pisoDefault = pisos.find(f => f.nombre === 'T2') || pisos[0];
-        this.pisoActual.set(pisoDefault);
-      }
-    });
 
     effect(() => {
       const llegoAlTop = this.mostrarOverlay();
@@ -190,42 +187,7 @@ export class MainComponent {
       }
     });
 
-    // Intro al entrar al edificio: aterrizamos en T2, esperamos 1 segundo y
-    // cambiamos solo a T; recién ahí el usuario puede elegir piso
-    // (mientras corre la intro, los botones de piso están bloqueados).
-    effect((onCleanup) => {
-      if (!this.mostrarOverlay()) {
-        this.introEnCurso.set(false);
-        return;
-      }
 
-      // Lecturas sin tracking: si los pisos llegan después (Firestore), que no
-      // reinicie la secuencia y patée al usuario del piso que esté eligiendo.
-      const pisos = untracked(() => this.edificioCompleto());
-      const pisoT2 = pisos.find(f => f.nombre === 'T2');
-      const pisoT = pisos.find(f => f.nombre === 'T');
-      if (!pisoT2 || !pisoT) return; // sin T2/T no hay intro
-
-      // Fase 1: fijar T2 en el momento en que el overlay queda visible.
-      this.introEnCurso.set(true);
-      this.pisoActual.set({ ...pisoT2 });
-
-      // Fase 2: a los 1 segundo, pasar a T solo si seguimos dentro y nadie
-      // tocó el piso (el guard cubre salidas rápidas del overlay).
-      const timer = setTimeout(() => {
-        const dentro = untracked(() => this.mostrarOverlay());
-        const actual = untracked(() => this.pisoActual());
-        if (dentro && actual?.nombre === 'T2') {
-          this.pisoActual.set({ ...pisoT });
-        }
-        this.introEnCurso.set(false);
-      }, 1000);
-
-      onCleanup(() => {
-        clearTimeout(timer);
-        this.introEnCurso.set(false);
-      });
-    });
 
   }
 
@@ -414,7 +376,9 @@ export class MainComponent {
     } else if (this.perspectivaActual() === 'IZQUIERDA') {
       this.ejecutarSecuencia([{ video: 'home_izquierda_reverse.mp4', poster: 'home.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'FRENTE' }]);
     } else if (this.perspectivaActual() === 'DERECHA') {
-      this.ejecutarSecuencia([{ video: 'derecha_izquierda.mp4', poster: 'home_izquierda.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'IZQUIERDA' }]);
+      this.ejecutarSecuencia([{ video: 'derecha_detras.mp4', poster: 'detras.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'DETRAS' }]);
+    } else if (this.perspectivaActual() === 'DETRAS') {
+      this.ejecutarSecuencia([{ video: 'detras_izquierda.mp4', poster: 'home_izquierda.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'IZQUIERDA' }]);
     }
   }
 
@@ -424,21 +388,26 @@ export class MainComponent {
     } else if (this.perspectivaActual() === 'DERECHA') {
       this.ejecutarSecuencia([{ video: 'home_derecha_reverse.mp4', poster: 'home.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'FRENTE' }]);
     } else if (this.perspectivaActual() === 'IZQUIERDA') {
-      this.ejecutarSecuencia([{ video: 'izquierda_derecha.mp4', poster: 'home_derecha.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'DERECHA' }]);
+      this.ejecutarSecuencia([{ video: 'izquierda_detras.mp4', poster: 'detras.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'DETRAS' }]);
+    } else if (this.perspectivaActual() === 'DETRAS') {
+      this.ejecutarSecuencia([{ video: 'detras_derecha.mp4', poster: 'home_derecha.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'DERECHA' }]);
     }
   }
 
   entrarEdificio() {
     const sequence: VideoStep[] = [];
     if (this.perspectivaActual() === 'DERECHA') {
-      sequence.push({ video: 'home_derecha_reverse.mp4', poster: 'home.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'FRENTE' });
+      sequence.push({ video: 'derecha_top.mp4', poster: 'top.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
     } else if (this.perspectivaActual() === 'IZQUIERDA') {
-      sequence.push({ video: 'home_izquierda_reverse.mp4', poster: 'home.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'FRENTE' });
+      sequence.push({ video: 'izquierda_top.mp4', poster: 'top.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
+    } else if (this.perspectivaActual() === 'FRENTE') {
+      sequence.push({ video: 'home_top.mp4', poster: 'top.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
+    } else if (this.perspectivaActual() === 'DETRAS') {
+      sequence.push({ video: 'detras_top.mp4', poster: 'top.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
     }
-    sequence.push({ video: 'top.mp4', poster: 'top.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
     const pisos = this.edificioCompleto();
     if (pisos.length > 0) {
-      const pisoDefault = pisos.find(f => f.nombre === 'T2') || pisos[0];
+      const pisoDefault = pisos.find(f => f.nombre === 'T') || pisos[0];
       this.pisoActual.set(pisoDefault);
     }
     this.ejecutarSecuencia(sequence);
@@ -470,6 +439,9 @@ export class MainComponent {
         sequence.push({ video: 'home_derecha_reverse.mp4', poster: 'home.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'FRENTE' });
       } else if (this.perspectivaActual() === 'IZQUIERDA') {
         sequence.push({ video: 'home_izquierda_reverse.mp4', poster: 'home.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'FRENTE' });
+      } else if (this.perspectivaActual() === 'DETRAS') {
+        sequence.push({ video: 'detras_derecha.mp4', poster: 'home_derecha.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'FRENTE' });
+        sequence.push({ video: 'home_derecha_reverse.mp4', poster: 'home.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'FRENTE' });
       }
       sequence.push({ video: 'intro_reverse.mp4', poster: 'intro.webp', targetState: 'INICIO', targetPerspectiva: 'FRENTE' });
     }
