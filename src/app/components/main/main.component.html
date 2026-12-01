@@ -12,11 +12,12 @@
        [class.hidden]="posterOculto()"
        alt="" />
 
-  <!-- Video de intro (inicial_web): primer plano de fondo en estado INICIO -->
+  <!-- Portada en video (videos-menu/00_Portada.mp4): si el usuario no toca el
+       botón de inicio, se reproduce en loop mientras dura la pantalla de INICIO -->
   @if (mostrarIntroVideo()) {
     <video #introVideo
            class="intro-video"
-           src="videos/inicial_web.mp4"
+           src="videos/videos-menu/00_Portada.mp4"
            poster="fotos/intro.webp"
            autoplay muted loop playsinline
            (canplay)="onIntroCanPlay(introVideo)"
