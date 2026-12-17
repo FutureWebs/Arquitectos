@@ -55,6 +55,43 @@
   object-fit: cover;
   z-index: 2;
   pointer-events: none;
+  /* Aparición: la portada entra con un fundido desde la foto de intro.
+     Es una ANIMACIÓN: corre UNA sola vez al insertar el elemento — los
+     reinicios del loop no la re-disparan. */
+  animation: portada-aparece 0.9s ease both;
+}
+
+/* Transición de aparición de la portada: de opacidad0 a1. */
+@keyframes portada-aparece {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Salida de la portada: fundido de0.6s hacia el video de transición
+   (intro.mp4) — transición video → video. Se cancela la animación de
+   entrada (fill: both mantendría opacidad1) para poder atenuar a0. */
+.intro-video.saliendo {
+  animation: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+/* Velo blanco del top: enmascara el corte entre el video (fondo nítido) y
+   el plano de T (fondo blanco) al llegar y al salir. Entra rápido (0.35s)
+   para cubrir el corte y sale más suave (0.45s) para que el cambio se vea
+   gradual. z30: sobre póster (1)/portada (2)/videos, bajo overlay (40). */
+.velo-top {
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 30;
+  transition: opacity 0.45s ease-out;
+}
+.velo-top.active {
+  opacity: 1;
+  transition: opacity 0.35s ease-in;
 }
 
 .loading-screen {
