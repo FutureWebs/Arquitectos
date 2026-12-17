@@ -68,19 +68,19 @@ export class MainComponent {
   private readonly contornosEdificio: Record<Perspectiva, { d: string; x: number; y: number }> = {
     FRENTE: {
       d: 'M0.519043 63.0045L30.519 789.005L146.019 855.005L338.019 720.005L362.019 48.0045L306.019 44.0045V8.00452L264.019 0.504517L190.019 8.00452V44.0045L0.519043 63.0045Z',
-      x: 783, y: 146
+      x: 778, y: 151
     },
     DERECHA: {
       d: 'M0.513 34.5L18.513 735L234.013 840.5L336.013 784.5L358.013 0.5H222.513V34.5H0.513Z',
-      x: 785, y: 140
+      x: 783, y: 158
     },
     IZQUIERDA: {
       d: 'M355.014 52.5018L328.014 785.502L224.014 840.502L11.0144 743.002L8.51443 532.502L17.0144 528.502L0.514435 5.5018L49.5144 0.501801L120.514 5.5018V37.5018L355.014 52.5018Z',
-      x: 789, y: 140
+      x: 782, y: 156
     },
     DETRAS: {
       d: 'M0.515104 44.5012L21.5151 750.001L139.015 805.501L336.015 685.501L354.015 33.0012L237.015 27.0012L187.515 31.0012V5.00122L136.515 0.501221L55.0151 5.00122V44.5012H0.515104Z',
-      x: 792, y: 157
+      x: 781, y: 165
     }
   };
 
@@ -136,6 +136,14 @@ export class MainComponent {
     this.introVideoActivo && this.portadaLista() &&
     this.estadoActual() === 'INICIO' && !this.isVideoPlaying()
   );
+  /** La portada se está yendo: fundido hacia el video de transición (intro.mp4). */
+  portadaSaliendo = signal(false);
+  /** Evita repetir la despedida mientras el video de transición sigue en INICIO. */
+  private portadaDespidio = false;
+  /** Velo blanco: suaviza el corte video (fondo nítido) ↔ plano de T (fondo blanco). */
+  veloTop = signal(false);
+  private veloTimer: ReturnType<typeof setTimeout> | null = null;
+  private veloSeguro: ReturnType<typeof setTimeout> | null = null;
 
   onIntroCanPlay(video: HTMLVideoElement) {
     if (video.paused) {
@@ -188,6 +196,24 @@ export class MainComponent {
     effect(() => {
       if (this.estadoActual() === 'NAVEGANDO_360') {
         this.precargarPosters360();
+      }
+    });
+
+    // Portada → intro.mp4: cuando el video de transición arranca (sigue en
+    // INICIO hasta que termina), la portada se despide con un fundido de0.6s
+    // en vez de cortarse de golpe. `portadaDespidio` evita repetir el fundido
+    // mientras ese mismo video sigue reproduciéndose; se rearma en reposo.
+    effect(() => {
+      if (!this.isVideoPlaying()) {
+        this.portadaDespidio = false;
+      } else if (
+        this.estadoActual() === 'INICIO' &&
+        this.portadaLista() &&
+        !this.portadaDespidio
+      ) {
+        this.portadaDespidio = true;
+        this.portadaSaliendo.set(true);
+        setTimeout(() => this.portadaSaliendo.set(false), 600);
       }
     });
 
@@ -285,7 +311,7 @@ export class MainComponent {
       `${this.pathFotos}home.webp`,
       `${this.pathFotos}home_derecha.webp`,
       `${this.pathFotos}home_izquierda.webp`,
-      `${this.pathFotos}top.webp`,
+      `${this.pathFotos}Satelital/webp/Top_01.webp`,
     ];
     const cargar = () => this.mediaCache.precargarPosters(urls);
     if ('requestIdleCallback' in window) {
@@ -296,10 +322,41 @@ export class MainComponent {
   }
 
 
+  /** Velo blanco del top: entra rápido para cubrir el corte; se suelta cuando
+   *  ya se ve el contenido de destino. El seguro evita una pantalla blanca
+   *  eterna si el video de destino no llega a arrancar. */
+  private activarVeloTop() {
+    this.veloTop.set(true);
+    if (this.veloSeguro) clearTimeout(this.veloSeguro);
+    this.veloSeguro = setTimeout(() => this.veloTop.set(false), 3000);
+  }
+
+  private soltarVeloTop(ms = 350) {
+    if (this.veloSeguro) {
+      clearTimeout(this.veloSeguro);
+      this.veloSeguro = null;
+    }
+    if (this.veloTimer) clearTimeout(this.veloTimer);
+    this.veloTimer = setTimeout(() => {
+      this.veloTop.set(false);
+      this.veloTimer = null;
+    }, ms);
+  }
+
   onVideoTimeUpdate() {
     if (!this.videoElement || !this.pasoEnReproduccion) return;
 
     const videoNode = this.videoElement.nativeElement;
+
+    // Cerca del final del video de entrada al top: el velo blanco entra ANTES
+    // del corte (el plano de T tiene fondo blanco) para que no se note.
+    if (
+      this.pasoEnReproduccion.targetState === 'ADENTRO' &&
+      videoNode.duration && !videoNode.paused &&
+      videoNode.currentTime > videoNode.duration - 0.4
+    ) {
+      this.activarVeloTop();
+    }
 
     // 1. Revelado: el video pasa a visible, pero el póster sigue ENCIMA
     //    (z-index) hasta que el browser confirma con requestVideoFrameCallback
@@ -308,6 +365,9 @@ export class MainComponent {
       this.esperandoInicioVideo = false;
       this.isVideoPlaying.set(true);
       this.revelarVideoCuandoPintado(videoNode);
+      // Primer frame: si hay velo blanco (salida del top), se suelta ya —
+      // el fundido blanco → video nítido es la transición de salida.
+      if (this.veloTop()) this.soltarVeloTop(0);
       return;
     }
 
@@ -359,6 +419,7 @@ export class MainComponent {
    */
 
   onVideoEnded() {
+    const llegoAlTop = this.pasoEnReproduccion?.targetState === 'ADENTRO';
     if (this.pasoEnReproduccion) {
       // Corte final seco en el frame exacto: la foto de destino ya estaba
       // cargada y apuntando desde el bloque 2, así que es un cambio de
@@ -367,6 +428,13 @@ export class MainComponent {
       this.isVideoPlaying.set(false);
       this.posterOculto.set(false);
       this.estadoActual.set(this.pasoEnReproduccion.targetState);
+    }
+
+    // Velo blanco (llegada al top): se mantiene un instante tras el corte y
+    // luego se suelta, revelando el plano de T con el overlay ya fundiéndose.
+    if (llegoAlTop) {
+      this.activarVeloTop();
+      this.soltarVeloTop(350);
     }
 
     // Pasamos al siguiente paso en la cola sin esperas
@@ -407,13 +475,13 @@ export class MainComponent {
   entrarEdificio() {
     const sequence: VideoStep[] = [];
     if (this.perspectivaActual() === 'DERECHA') {
-      sequence.push({ video: 'derecha_top.mp4', poster: 'top.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
+      sequence.push({ video: 'derecha_top.mp4', poster: 'Satelital/webp/Top_01.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
     } else if (this.perspectivaActual() === 'IZQUIERDA') {
-      sequence.push({ video: 'izquierda_top.mp4', poster: 'top.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
+      sequence.push({ video: 'izquierda_top.mp4', poster: 'Satelital/webp/Top_01.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
     } else if (this.perspectivaActual() === 'FRENTE') {
-      sequence.push({ video: 'home_top.mp4', poster: 'top.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
+      sequence.push({ video: 'home_top.mp4', poster: 'Satelital/webp/Top_01.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
     } else if (this.perspectivaActual() === 'DETRAS') {
-      sequence.push({ video: 'detras_top.mp4', poster: 'top.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
+      sequence.push({ video: 'detras_top.mp4', poster: 'Satelital/webp/Top_01.webp', targetState: 'ADENTRO', targetPerspectiva: 'FRENTE' });
     }
     const pisos = this.edificioCompleto();
     if (pisos.length > 0) {
@@ -441,6 +509,9 @@ export class MainComponent {
   }
 
   volverAtras() {
+    // Salir del top: velo blanco para enmascarar el corte plano (fondo
+    // blanco) → video (fondo nítido); se suelta en el primer frame del video.
+    if (this.estadoActual() === 'ADENTRO') this.activarVeloTop();
     const sequence: VideoStep[] = [];
     if (this.estadoActual() === 'ADENTRO') {
       sequence.push({ video: 'top_reverse.mp4', poster: 'home.webp', targetState: 'NAVEGANDO_360', targetPerspectiva: 'FRENTE' });
