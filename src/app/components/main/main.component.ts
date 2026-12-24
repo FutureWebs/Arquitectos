@@ -10,6 +10,7 @@ import { InfoCard } from '../info-card/info-card';
 import { GalleryCarouselComponent } from '../gallery-carousel/gallery-carousel.component';
 import { InfoDepto } from '../../models/info-depto';
 import { MediaPreloadService } from '../../services/media-preload.service';
+import {ThemeService} from '../../services/theme.service';
 
 type AppState = 'INICIO' | 'NAVEGANDO_360' | 'ADENTRO';
 type Perspectiva = 'FRENTE' | 'DERECHA' | 'IZQUIERDA' | 'DETRAS';
@@ -32,7 +33,7 @@ export class MainComponent {
   private buildingService = inject(BuildingDataService);
   private cdr = inject(ChangeDetectorRef);
   private mediaCache = inject(MediaPreloadService);
-
+  themeService = inject(ThemeService);
   @ViewChild('mainVideo') videoElement!: ElementRef<HTMLVideoElement>;
 
   private pathVideos = 'videos/';
@@ -52,7 +53,7 @@ export class MainComponent {
   edificioCompleto = this.buildingService.edificioPisos;
   pisoActual = signal<Floor | null>(null);
 
-  currentPoster = signal<string>(`${this.pathFotos}intro.webp`);
+  currentPoster = signal<string>(this.assetPoster('intro.webp'));
   currentVideoUrl = signal<string>('');
 
   mostrarInfo = false;
@@ -126,9 +127,26 @@ export class MainComponent {
     'videos/videos-menu/Alto Panorama - video showroom (2).mp4'
   ];
 
-  // Portada en video (videos-menu/00_Portada.mp4): mientras el usuario no toca
-  // el botón de inicio, se reproduce en loop en estado INICIO.
-  // Para ocultarlo: poner en false (sin borrar nada).
+
+  private get esTemaOscuro(): boolean {
+    return this.themeService.currentTheme() === 'dark';
+  }
+
+  private assetVideo(nombre: string): string {
+    // Ejemplo con carpeta por tema: assets/videos/dark/home_derecha.mp4
+    const carpeta = this.esTemaOscuro ? 'dark/' : '';
+    return `${this.pathVideos}${carpeta}${nombre}`;
+  }
+
+  protected assetPoster(nombre: string): string {
+    // Ejemplo con sufijo para paradas: home_dark.webp o Satelital/webp/Top_01_dark.webp
+    if (!this.esTemaOscuro) return `${this.pathFotos}${nombre}`;
+    const dot = nombre.lastIndexOf('.');
+    return dot === -1
+      ? `${this.pathFotos}${nombre}_dark`
+      : `${this.pathFotos}${nombre.slice(0, dot)}_dark${nombre.slice(dot)}`;
+  }
+
   private readonly introVideoActivo: boolean = true;
   /** Se pone en true1s después de terminar de cargar la página (ver ngOnInit). */
   portadaLista = signal(false);
@@ -173,8 +191,26 @@ export class MainComponent {
     this.recomendacionOrientacion.set(false);
   }
 
+  private posterBaseActual(): string {
+    if (this.estadoActual() === 'INICIO') return 'intro.webp';
+    if (this.estadoActual() === 'ADENTRO') return 'Satelital/webp/Top_01.webp';
+    switch (this.perspectivaActual()) {
+      case 'DERECHA': return 'home_derecha.webp';
+      case 'IZQUIERDA': return 'home_izquierda.webp';
+      case 'DETRAS': return 'detras.webp';
+      default: return 'home.webp';
+    }
+  }
   constructor() {
 
+    effect(() => {
+      this.themeService.currentTheme(); // dispara al cambiar light/dark
+      this.precargarPosters360();
+      if (!this.isAnimating() && !this.isVideoPlaying()) {
+        const base = this.posterBaseActual();
+        this.currentPoster.set(this.assetPoster(base));
+      }
+    });
 
     effect(() => {
       const llegoAlTop = this.mostrarOverlay();
@@ -271,7 +307,7 @@ export class MainComponent {
 
     const paso = this.videoQueue.shift()!;
     this.pasoEnReproduccion = paso;
-    this.targetPosterForEnd = `${this.pathFotos}${paso.poster}`;
+    this.targetPosterForEnd = this.assetPoster(paso.poster);
 
     this.isVideoPlaying.set(false);
     this.posterOculto.set(false);
@@ -290,7 +326,7 @@ export class MainComponent {
     if (this.pasoEnReproduccion !== paso) return;
 
     // 2) Recién ahora asignamos la URL del video y lo reproducimos
-    this.currentVideoUrl.set(`${this.pathVideos}${paso.video}`);
+    this.currentVideoUrl.set(this.assetVideo(paso.video));
     this.esperandoInicioVideo = true;
     this.cdr.detectChanges();
 
@@ -307,13 +343,15 @@ export class MainComponent {
   }
 
   private precargarPosters360() {
-    const urls = [
-      `${this.pathFotos}home.webp`,
-      `${this.pathFotos}home_derecha.webp`,
-      `${this.pathFotos}home_izquierda.webp`,
-      `${this.pathFotos}Satelital/webp/Top_01.webp`,
+    const paradas = [
+      'home.webp',
+      'home_derecha.webp',
+      'home_izquierda.webp',
+      'Satelital/webp/Top_01.webp',
     ];
+    const urls = paradas.map(p => this.assetPoster(p));
     const cargar = () => this.mediaCache.precargarPosters(urls);
+
     if ('requestIdleCallback' in window) {
       window.requestIdleCallback(() => cargar(), { timeout: 3000 });
     } else {
