@@ -19,7 +19,7 @@
            class="intro-video"
            [class.saliendo]="portadaSaliendo()"
            src="videos/videos-menu/00_Portada.mp4"
-           poster="fotos/intro.webp"
+           [attr.poster]="assetPoster('intro.webp')"
            autoplay muted loop playsinline
            (canplay)="onIntroCanPlay(introVideo)"
            aria-hidden="true">

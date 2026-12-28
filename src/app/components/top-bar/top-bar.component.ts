@@ -1,6 +1,7 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import {Component, EventEmitter, inject, Input, Output} from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { TranslatePipe } from '@ngx-translate/core';
+import {ThemeService} from '../../services/theme.service';
 @Component({
   selector: 'app-top-bar',
   standalone: true,
@@ -25,6 +26,7 @@ export class TopBarComponent {
   @Output() fullscreenToggled = new EventEmitter<void>();
   @Output() galleryClicked = new EventEmitter<void>();
 
+  themeService = inject(ThemeService);
   ubicacionUrl = 'https://maps.app.goo.gl/N3P3VjhsurUdVeBo8';
 
   onMenuClick() {
@@ -42,4 +44,10 @@ export class TopBarComponent {
   onGalleryClick() {
     this.galleryClicked.emit();
   }
+
+  toggleTheme(event: MouseEvent) {
+    const nextTheme = this.themeService.current === 'light' ? 'dark' : 'light';
+    this.themeService.setTheme(nextTheme, { animate: true, event: event });
+  }
+
 }
