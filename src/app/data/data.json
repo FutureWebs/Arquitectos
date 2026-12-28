@@ -2211,7 +2211,7 @@
       {
         "nivel": 7,
         "nombre": "6",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_06.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/Piso_05.webp",
         "apartamentos": [
           {
             "id": "P6-Apto-11",
@@ -4813,7 +4813,7 @@
       {
         "nivel": 19,
         "nombre": "18",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_18.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/Piso_17.webp",
         "apartamentos": [
           {
             "id": "P18-Apto-5",
