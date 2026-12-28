@@ -56,3 +56,18 @@
 
   </div>
 </div>
+
+<!-- Modal del Recorrido 3D: visor Pano2VR en iframe a pantalla completa
+     (rutas locales de public/fotos/renders/... o GitHub Pages para los
+     recorridos que aún no se subieron al proyecto) -->
+@if (recorrido3DAbierto) {
+  <div class="recorrido3d-overlay">
+    <button class="btn-cerrar-recorrido" (click)="cerrarRecorrido3D()" aria-label="Cerrar recorrido">
+      <mat-icon>close</mat-icon>
+    </button>
+    <iframe [src]="planta3DSegura"
+            title="Recorrido 3D"
+            allowfullscreen
+            allow="fullscreen"></iframe>
+  </div>
+}

@@ -45,12 +45,14 @@
     [mostrarBackBtn]="estadoActual() !== 'INICIO'"
     [mostrarFullscreenBtn]="true"
     [mostrarActionBtns]="estadoActual() === 'NAVEGANDO_360'"
+    [mostrarGaleriaBtn]="estadoActual() === 'NAVEGANDO_360' || estadoActual() === 'ADENTRO'"
+    [galeriaDeshabilitada]="estadoActual() === 'ADENTRO' && !esPisoConGaleria()"
     [isBlocked]="isAnimating()"
     [isFullscreen]="isFullscreen()"
     (menuClicked)="abrirMenuPrincipal()"
     (backClicked)="volverAtras()"
     (fullscreenToggled)="toggleFullscreen()"
-    (galleryClicked)="galeriaAbierta.set(true)">
+    (galleryClicked)="abrirGaleria()">
   </app-top-bar>
 
 
@@ -136,7 +138,7 @@
   [enInicio]="estadoActual() === 'INICIO'"
   (closeSidenav)="isSidenavOpen.set(false)"
   (inicioClicked)="onMenuInicio()"
-  (galleryClicked)="galeriaAbierta.set(true)"
+  (galleryClicked)="abrirGaleriaGeneral()"
   (tourClicked)="tourAbierto.set(true)"
   (videosClicked)="videosAbiertos.set(true)">
 </app-sidenav>
@@ -144,7 +146,7 @@
 <!-- Carrusel de renders (botón Galería del top-bar) -->
 <app-gallery-carousel
   [isVisible]="galeriaAbierta()"
-  [imagenes]="imagenesRender"
+  [imagenes]="imagenesGaleria()"
   (closed)="galeriaAbierta.set(false)">
 </app-gallery-carousel>
 

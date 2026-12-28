@@ -41,6 +41,8 @@ export interface Floor {
   nivel: number;
   nombre: string;
   planoFondoSvg: string;
+  /** Imágenes de la Galería de este piso (usada en E, PB y T). */
+  imagenes?: string[];
   apartamentos: Apartment[];
 }
 

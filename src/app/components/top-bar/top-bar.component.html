@@ -31,9 +31,9 @@
 
   <!-- Grupo Derecha: Galería + Ubicación + Pantalla Completa -->
   <div class="top-right-group">
-    @if (mostrarActionBtns) {
+    @if (mostrarGaleriaBtn) {
       <button class="btn-glass"
-              [disabled]="isBlocked"
+              [disabled]="isBlocked || galeriaDeshabilitada"
               (click)="onGalleryClick()"
               aria-label="Galería">
         <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
@@ -42,7 +42,9 @@
           <path d="M21 15l-5-5L5 21"/>
         </svg>
       </button>
+    }
 
+    @if (mostrarActionBtns) {
       <a class="btn-glass"
          [href]="ubicacionUrl"
          target="_blank"
