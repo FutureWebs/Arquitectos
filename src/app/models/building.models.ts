@@ -43,6 +43,10 @@ export interface Floor {
   planoFondoSvg: string;
   /** Imágenes de la Galería de este piso (usada en E, PB y T). */
   imagenes?: string[];
+  /** URL del recorrido 3D del piso (index.html del export local) — habilita la tab. */
+  planta3D?: string;
+  /** Zona cliqueable del piso especial (E/PB/T): path en coordenadas de la imagen (1920×1080). */
+  zonaSvg?: { w: number; h: number; d: string };
   apartamentos: Apartment[];
 }
 

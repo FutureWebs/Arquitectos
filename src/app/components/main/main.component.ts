@@ -609,10 +609,39 @@ export class MainComponent {
   abrirDetalle(apto: Apartment) {
     this.svgInfo = true;
     this.mostrarInfo = true;
+    this.modoPisoInfo = false;
     this.infoSeleccionada = {
       ...apto.datosEstaticos,
       disponibilidad: apto.disponibilidadText || apto.estado
     };
+  }
+
+  /** Modal de un piso especial (E/PB/T): solo Galería + Recorrido 3D.
+   *  La galería muestra las mismas imágenes que el botón del360 (piso.imagenes);
+   *  el recorrido se abre igual que el de los deptos con piso.planta3D (iframe). */
+  modoPisoInfo = false;
+
+  abrirDetallePiso(piso: Floor | null) {
+    if (!piso) return;
+    this.infoSeleccionada = {
+      titulo: piso.nombre,
+      edificio: '',
+      piso: piso.nombre,
+      tipologia: '',
+      metrosCuadrados: 0,
+      banios: 0,
+      dormitorios: 0,
+      lavadero: false,
+      balcon: false,
+      cochera: false,
+      fotoTitulo: '',
+      imagenes: piso.imagenes ?? [],
+      plano: '',
+      planta3D: piso.planta3D ?? ''
+    };
+    this.modoPisoInfo = true;
+    this.svgInfo = true;
+    this.mostrarInfo = true;
   }
 
   abrirInfo() {

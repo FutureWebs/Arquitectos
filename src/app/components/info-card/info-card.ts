@@ -17,14 +17,17 @@ import { InfoDepto } from '../../models/info-depto';
 export class InfoCard implements OnChanges {
   @Input() info!: InfoDepto;
   @Input() visible = false;
+  /** Modal de piso especial (E/PB/T): solo Galería + Recorrido 3D. */
+  @Input() modoPiso = false;
   @Output() close = new EventEmitter<void>();
   @Output() open = new EventEmitter<void>();
 
   activeTab: 'informacion' | 'galeria' | 'planos' = 'informacion';
 
   ngOnChanges(changes: SimpleChanges) {
-    if ((changes['visible'] && this.visible) || changes['info']) {
-      this.activeTab = 'informacion';
+    if ((changes['visible'] && this.visible) || changes['info'] || changes['modoPiso']) {
+      // En modo piso (E/PB/T) se abre directo en Galería (no hay Información)
+      this.activeTab = this.modoPiso ? 'galeria' : 'informacion';
     }
   }
 

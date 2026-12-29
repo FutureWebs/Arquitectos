@@ -129,7 +129,8 @@
       (backPressed)="volverAtras()"
       (toggleFullscreen)="toggleFullscreen()"
       (floorChanged)="onFloorChanged($event)"
-      (apartmentSelected)="abrirDetalle($event)">
+      (apartmentSelected)="abrirDetalle($event)"
+      (zonaPisoClick)="abrirDetallePiso(pisoActual())">
     </app-edificio-overlay>
   }
 
@@ -182,6 +183,7 @@
   <app-info-card
     [info]="infoSeleccionada"
     [visible]="mostrarInfo"
+    [modoPiso]="modoPisoInfo"
     (close)="cerrarInfo()"
     (open)="abrirInfo()">
   </app-info-card>

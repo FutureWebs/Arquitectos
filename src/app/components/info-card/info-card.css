@@ -267,3 +267,9 @@
   background: var(--color-gold-soft);
   color: var(--color-gold);
 }
+
+/* Tab deshabilitada: Recorrido 3D de E/PB/T mientras no haya recorridos */
+.tab-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

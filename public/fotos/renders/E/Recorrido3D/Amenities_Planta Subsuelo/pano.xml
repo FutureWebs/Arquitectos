@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour hassounds="0" apprev="20981" start="node6" appversion="7.1.7">
+  <panorama id="node6">
+    <input levelingpitch="0" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelbias="0.400" width="1750" overlap="1" levelbiashidpi="1.000" height="1750">
+      <level width="1750" predecode="0" preload="0" height="1750"/>
+      <level width="875" predecode="0" preload="0" height="875"/>
+      <level width="437" predecode="1" preload="1" height="437"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-210.252" fovmode="2">
+      <start pan="-120" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="125"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata comment="" latitude="" datetime="28/12/2026 08:42" title="" tags="P0" copyright="" author="" description="" heading="-210.252" customnodeid="" nodeid="node6" source="" info="" longitude="">
+      <mapcoords x="1.01074" mapid="FloorPlan02" x_floorplan_percent="57.5" y_floorplan_percent="26" y="-0.285645"/>
+    </userdata>
+    <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+      <label enabled="1" backgroundalpha="1" wordwrap="1" textcolor="0x000000" background="1" bordercolor="0x000000" width="180" border="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" height="20"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0"/>
+      <hotspot id="Point01" title="" pan="-281.98" url="{node5}" skinid="ht_node" tilt="3.64" target="70.0/0.0/125.0" description=""/>
+      <hotspot id="Point02" title="" pan="-19.34" url="{node7}" skinid="ht_node" tilt="-1.52" target="13.5/-5.5/125.0" description=""/>
+      <hotspot id="Point03" title="" pan="-114.03" url="{node8}" skinid="ht_node" tilt="-3.33" target="-45.0/0.0/125.0" description=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomafteroutfov="40" enabled="1" zoomafterinfov="140" delay="none" zoomout="0" zoomoutpause="1" softedge="0" zoomin="0" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" contextfullscreen="1" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextvr="1" zoomcentercursor="1" dblclickfullscreen="0" sensitivity="8" lockedkeyboard="0" hideabout="0" lockedmouse="0" invertwheel="0" simulatemass="1" rubberband="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelingpitch="0" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelbias="0.400" width="1750" overlap="1" levelbiashidpi="1.000" height="1750">
+      <level width="1750" predecode="0" preload="0" height="1750"/>
+      <level width="875" predecode="0" preload="0" height="875"/>
+      <level width="437" predecode="1" preload="1" height="437"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-30.1769" fovmode="2">
+      <start pan="-120" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="125"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata comment="" latitude="" datetime="21/12/2026 12:17" title="" tags="P0" copyright="" author="" description="" heading="-30.1769" customnodeid="" nodeid="node7" source="" info="" longitude="">
+      <mapcoords x="0.804749" mapid="FloorPlan02" x_floorplan_percent="45.7813" y_floorplan_percent="45.5" y="-0.499878"/>
+    </userdata>
+    <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+      <label enabled="1" backgroundalpha="1" wordwrap="1" textcolor="0x000000" background="1" bordercolor="0x000000" width="180" border="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" height="20"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0"/>
+      <hotspot id="Point01" title="" pan="-200.49" url="{node6}" skinid="ht_node" tilt="-5.52" target="-120.0/0.0/125.0" description=""/>
+      <hotspot id="Point02" title="" pan="-25.74" url="{node3}" skinid="ht_node" tilt="-3.09" target="116.2/-2.9/125.0" description=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomafteroutfov="40" enabled="1" zoomafterinfov="140" delay="none" zoomout="0" zoomoutpause="1" softedge="0" zoomin="0" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" contextfullscreen="1" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextvr="1" zoomcentercursor="1" dblclickfullscreen="0" sensitivity="8" lockedkeyboard="0" hideabout="0" lockedmouse="0" invertwheel="0" simulatemass="1" rubberband="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node8">
+    <input levelingpitch="0" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelbias="0.400" width="1750" overlap="1" levelbiashidpi="1.000" height="1750">
+      <level width="1750" predecode="0" preload="0" height="1750"/>
+      <level width="875" predecode="0" preload="0" height="875"/>
+      <level width="437" predecode="1" preload="1" height="437"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-215.496" fovmode="2">
+      <start pan="-45" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="125"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata comment="" latitude="" datetime="28/12/2026 08:42" title="" tags="P0" copyright="" author="" description="" heading="-215.496" customnodeid="" nodeid="node8" source="" info="" longitude="">
+      <mapcoords x="0.502625" mapid="FloorPlan02" x_floorplan_percent="28.5938" y_floorplan_percent="26.25" y="-0.288391"/>
+    </userdata>
+    <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+      <label enabled="1" backgroundalpha="1" wordwrap="1" textcolor="0x000000" background="1" bordercolor="0x000000" width="180" border="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" height="20"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0"/>
+      <hotspot id="Point01" title="" pan="-24.49" url="{node9}" skinid="ht_node" tilt="-7.24" target="-121.4/-4.9/125.0" description=""/>
+      <hotspot id="Point02" title="" pan="-297.95" url="{node6}" skinid="ht_node" tilt="-2.01" target="66.0/2.3/125.0" description=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomafteroutfov="40" enabled="1" zoomafterinfov="140" delay="none" zoomout="0" zoomoutpause="1" softedge="0" zoomin="0" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" contextfullscreen="1" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextvr="1" zoomcentercursor="1" dblclickfullscreen="0" sensitivity="8" lockedkeyboard="0" hideabout="0" lockedmouse="0" invertwheel="0" simulatemass="1" rubberband="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node9">
+    <input levelingpitch="0" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelbias="0.400" width="1750" overlap="1" levelbiashidpi="1.000" height="1750">
+      <level width="1750" predecode="0" preload="0" height="1750"/>
+      <level width="875" predecode="0" preload="0" height="875"/>
+      <level width="437" predecode="1" preload="1" height="437"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="143.836" fovmode="2">
+      <start pan="105" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="125"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata comment="" latitude="" datetime="28/12/2026 08:42" title="" tags="P0" copyright="" author="" description="" heading="143.836" customnodeid="" nodeid="node9" source="" info="" longitude="">
+      <mapcoords x="0.293884" mapid="FloorPlan02" x_floorplan_percent="16.7188" y_floorplan_percent="50.25" y="-0.552063"/>
+    </userdata>
+    <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+      <label enabled="1" backgroundalpha="1" wordwrap="1" textcolor="0x000000" background="1" bordercolor="0x000000" width="180" border="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" height="20"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0"/>
+      <hotspot id="Point01" title="" pan="-245.94" url="{node8}" skinid="ht_node" tilt="-3.27" target="62.5/-2.2/125.0" description=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomafteroutfov="40" enabled="1" zoomafterinfov="140" delay="none" zoomout="0" zoomoutpause="1" softedge="0" zoomin="0" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" contextfullscreen="1" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextvr="1" zoomcentercursor="1" dblclickfullscreen="0" sensitivity="8" lockedkeyboard="0" hideabout="0" lockedmouse="0" invertwheel="0" simulatemass="1" rubberband="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input levelingpitch="0" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelbias="0.400" width="1750" overlap="1" levelbiashidpi="1.000" height="1750">
+      <level width="1750" predecode="0" preload="0" height="1750"/>
+      <level width="875" predecode="0" preload="0" height="875"/>
+      <level width="437" predecode="1" preload="1" height="437"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="42.3707" fovmode="2">
+      <start pan="54" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="125"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata comment="" latitude="" datetime="13/12/2026 18:06" title="" tags="P0|Planta_Baja" copyright="" author="" description="" heading="42.3707" customnodeid="" nodeid="node1" source="" info="" longitude="">
+      <mapcoords x="2.06818" mapid="FloorPlan01" x_floorplan_percent="77.6289" y_floorplan_percent="87.931" y="-1.82098"/>
+    </userdata>
+    <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+      <label enabled="1" backgroundalpha="1" wordwrap="1" textcolor="0x000000" background="1" bordercolor="0x000000" width="180" border="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" height="20"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0"/>
+      <hotspot id="Point01" title="" pan="-300.3" url="{node2}" skinid="ht_node" tilt="-6.06" target="0.0/0.0/146.3" description=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomafteroutfov="40" enabled="1" zoomafterinfov="140" delay="none" zoomout="0" zoomoutpause="1" softedge="0" zoomin="0" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" contextfullscreen="1" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextvr="1" zoomcentercursor="1" dblclickfullscreen="0" sensitivity="8" lockedkeyboard="0" hideabout="0" lockedmouse="0" invertwheel="0" simulatemass="1" rubberband="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input levelingpitch="0" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelbias="0.400" width="1750" overlap="1" levelbiashidpi="1.000" height="1750">
+      <level width="1750" predecode="0" preload="0" height="1750"/>
+      <level width="875" predecode="0" preload="0" height="875"/>
+      <level width="437" predecode="1" preload="1" height="437"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-90.4967" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="125"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata comment="" latitude="" datetime="13/12/2026 23:14" title="" tags="P0|Planta_Baja" copyright="" author="" description="" heading="-90.4967" customnodeid="" nodeid="node2" source="" info="" longitude="">
+      <mapcoords x="2.01874" mapid="FloorPlan01" x_floorplan_percent="75.7732" y_floorplan_percent="68.0371" y="-1.409"/>
+    </userdata>
+    <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+      <label enabled="1" backgroundalpha="1" wordwrap="1" textcolor="0x000000" background="1" bordercolor="0x000000" width="180" border="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" height="20"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0"/>
+      <hotspot id="Point01" title="" pan="-273.77" url="{node1}" skinid="ht_node" tilt="-3.08" target="54.0/0.0/125.0" description=""/>
+      <hotspot id="Point02" title="" pan="-355.54" url="{node3}" skinid="ht_node" tilt="-1.03" target="41.5/3.5/125.0" description=""/>
+      <hotspot id="Point03" title="" pan="-118.16" url="{node5}" skinid="ht_node" tilt="-1.94" target="79.2/-0.4/125.0" description=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomafteroutfov="40" enabled="1" zoomafterinfov="140" delay="none" zoomout="0" zoomoutpause="1" softedge="0" zoomin="0" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" contextfullscreen="1" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextvr="1" zoomcentercursor="1" dblclickfullscreen="0" sensitivity="8" lockedkeyboard="0" hideabout="0" lockedmouse="0" invertwheel="0" simulatemass="1" rubberband="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelingpitch="0" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelbias="0.400" width="1750" overlap="1" levelbiashidpi="1.000" height="1750">
+      <level width="1750" predecode="0" preload="0" height="1750"/>
+      <level width="875" predecode="0" preload="0" height="875"/>
+      <level width="437" predecode="1" preload="1" height="437"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-8.29734" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="125"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata comment="" latitude="" datetime="21/12/2026 12:00" title="" tags="P0|Planta_Baja" copyright="" author="" description="" heading="-8.29734" customnodeid="" nodeid="node3" source="" info="" longitude="">
+      <mapcoords x="1.79352" mapid="FloorPlan01" x_floorplan_percent="67.3196" y_floorplan_percent="74.6684" y="-1.54633"/>
+    </userdata>
+    <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+      <label enabled="1" backgroundalpha="1" wordwrap="1" textcolor="0x000000" background="1" bordercolor="0x000000" width="180" border="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" height="20"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0"/>
+      <hotspot id="Point01" title="" pan="-88.18" url="{node2}" skinid="ht_node" tilt="-1.14" target="-111.0/-3.9/125.0" description=""/>
+      <hotspot id="Point02" title="" pan="-12.28" url="{node4}" skinid="ht_node" tilt="-0.77" target="90.3/-2.8/125.0" description=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomafteroutfov="40" enabled="1" zoomafterinfov="140" delay="none" zoomout="0" zoomoutpause="1" softedge="0" zoomin="0" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" contextfullscreen="1" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextvr="1" zoomcentercursor="1" dblclickfullscreen="0" sensitivity="8" lockedkeyboard="0" hideabout="0" lockedmouse="0" invertwheel="0" simulatemass="1" rubberband="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelingpitch="0" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelbias="0.400" width="1750" overlap="1" levelbiashidpi="1.000" height="1750">
+      <level width="1750" predecode="0" preload="0" height="1750"/>
+      <level width="875" predecode="0" preload="0" height="875"/>
+      <level width="437" predecode="1" preload="1" height="437"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-90.7287" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="125"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata comment="" latitude="" datetime="28/12/2026 08:42" title="" tags="P0|Planta_Baja" copyright="" author="" description="" heading="-90.7287" customnodeid="" nodeid="node4" source="" info="" longitude="">
+      <mapcoords x="1.86768" mapid="FloorPlan01" x_floorplan_percent="70.1031" y_floorplan_percent="45.4907" y="-0.942078"/>
+    </userdata>
+    <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+      <label enabled="1" backgroundalpha="1" wordwrap="1" textcolor="0x000000" background="1" bordercolor="0x000000" width="180" border="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" height="20"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0"/>
+      <hotspot id="Point01" title="" pan="-183.21" url="{node3}" skinid="ht_node" tilt="-1.02" target="-93.9/2.6/125.0" description=""/>
+      <hotspot id="Point02" title="" pan="-259.85" url="{node7}" skinid="ht_node" tilt="-7.18" target="-111.1/-0.1/125.0" description=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomafteroutfov="40" enabled="1" zoomafterinfov="140" delay="none" zoomout="0" zoomoutpause="1" softedge="0" zoomin="0" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" contextfullscreen="1" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextvr="1" zoomcentercursor="1" dblclickfullscreen="0" sensitivity="8" lockedkeyboard="0" hideabout="0" lockedmouse="0" invertwheel="0" simulatemass="1" rubberband="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelingpitch="0" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelbias="0.400" width="1750" overlap="1" levelbiashidpi="1.000" height="1750">
+      <level width="1750" predecode="0" preload="0" height="1750"/>
+      <level width="875" predecode="0" preload="0" height="875"/>
+      <level width="437" predecode="1" preload="1" height="437"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="162.629" fovmode="2">
+      <start pan="70" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fov="125"/>
+      <max fovfisheye="360" pan="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata comment="" latitude="" datetime="28/12/2026 08:42" title="" tags="P0|Planta_Baja" copyright="" author="" description="" heading="162.629" customnodeid="" nodeid="node5" source="" info="" longitude="">
+      <mapcoords x="2.26868" mapid="FloorPlan01" x_floorplan_percent="85.1546" y_floorplan_percent="23.6074" y="-0.488892"/>
+    </userdata>
+    <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+      <label enabled="1" backgroundalpha="1" wordwrap="1" textcolor="0x000000" background="1" bordercolor="0x000000" width="180" border="1" backgroundcolor="0xffffff" borderradius="1" textalpha="1" borderalpha="1" height="20"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0"/>
+      <hotspot id="Point01" title="" pan="-8.65" url="{node2}" skinid="ht_node" tilt="3.24" target="0.0/0.0/125.0" description=""/>
+      <hotspot id="Point02" title="" pan="-102.85" url="{node6}" skinid="ht_node" tilt="-3.79" target="-120.0/0.0/125.0" description=""/>
+    </hotspots>
+    <media/>
+    <transition zoomfov="40" zoomafteroutfov="40" enabled="1" zoomafterinfov="140" delay="none" zoomout="0" zoomoutpause="1" softedge="0" zoomin="0" type="crossdissolve" blendtime="1" zoomspeed="2" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control contextprojections="0" contextfullscreen="1" lockedkeyboardzoom="0" speedwheel="1" lockedwheel="0" contextvr="1" zoomcentercursor="1" dblclickfullscreen="0" sensitivity="8" lockedkeyboard="0" hideabout="0" lockedmouse="0" invertwheel="0" simulatemass="1" rubberband="0" invertcontrol="1"/>
+  </panorama>
+  <masternode>
+    <userdata author="" comment="" title="" tags="" copyright="" description=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map id="FloorPlan02" zoomlevels="1" transparent="1" title="Planta_Subsuelo" floorplannorth="0" width="1280" crispedges="0" tileformat="png" type="file" bgcolor="rgba(255, 255, 255, 0)" index="0" height="800"/>
+  <map id="FloorPlan01" zoomlevels="1" transparent="1" title="Planta_Baja" floorplannorth="0" width="970" crispedges="0" tileformat="png" type="file" bgcolor="rgba(255, 255, 255, 0)" index="1" height="754"/>
+</tour>
