@@ -68,6 +68,11 @@ export class EdificioOverlay {
     return this.listaPisos.slice().reverse().slice(1);
   }
 
+  /** Salida de clic en la zona de un piso especial (E/PB/T) → modal de piso.
+   *  El path de `zonaSvg.d` ya viene en coordenadas de la imagen (1920×1080),
+   *  igual que `svgPathCode` de los deptos: no hace falta transform. */
+  @Output() zonaPisoClick = new EventEmitter<void>();
+
   deptoNumero(apto: Apartment): string {
     return apto.id.split('-Apto-')[1] || apto.id;
   }

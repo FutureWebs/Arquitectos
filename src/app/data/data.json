@@ -8,8 +8,15 @@
         "nombre": "E",
         "planoFondoSvg": "fotos/Satelital/webp/Estacionamiento.webp",
         "imagenes": [
-          "fotos/galeria-general/A-Render Principal Modificado (2).webp"
+          "fotos/renders/E/Render/07_Sum.jpg",
+          "fotos/renders/E/Render/08_Gym.jpg"
         ],
+        "planta3D": "fotos/renders/E/Recorrido3D/Amenities_Planta Subsuelo/index.html",
+        "zonaSvg": {
+          "w": 1115,
+          "h": 438,
+          "d": "M 425 471 L 411 736 L 1576 735 L 1564 475 H 1435 L 1430 274 H 461 V 471 H 425"
+        },
         "apartamentos": []
       },
       {
@@ -17,8 +24,16 @@
         "nombre": "PB",
         "planoFondoSvg": "fotos/Satelital/webp/Piso_00.webp",
         "imagenes": [
-          "fotos/galeria-general/B-Render Secundario Modificado (1).webp"
+          "fotos/renders/PB/Render/04_Ingreso.jpg",
+          "fotos/renders/PB/Render/05_Lobby.jpg",
+          "fotos/renders/PB/Render/06_Explanada juegos.jpg"
         ],
+        "planta3D": "fotos/renders/PB/Recorrido3D/Amenities_Ingreso/index.html",
+        "zonaSvg": {
+          "w": 929,
+          "h": 435,
+          "d": "M 522 716 H 1379 L 1371 479 H 1441 L 1429 271 L 1240 270 V 248 H 465 L 455 472 H 522 V 716"
+        },
         "apartamentos": []
       },
       {
@@ -5012,8 +5027,17 @@
         "nombre": "T",
         "planoFondoSvg": "fotos/Satelital/webp/Top_01.webp",
         "imagenes": [
-          "fotos/galeria-general/C-Render Peatonal (1) (1).webp"
+          "fotos/renders/T/Render/01_Aerea Diurna.jpg",
+          "fotos/renders/T/Render/02_Aerea Nocturna.png",
+          "fotos/renders/T/Render/03_Fachada Dia.jpg",
+          "fotos/renders/T/Render/09_Terraz.jpg"
         ],
+        "planta3D": "fotos/renders/T/Recorrido3D/Amenities_Rooftop/index.html",
+        "zonaSvg": {
+          "w": 966,
+          "h": 414,
+          "d": "M 461 275 L 443 721 H 1441.52 L 1422 326 L 1144 326 V 270 L 461 275"
+        },
         "apartamentos": []
       },
       {
