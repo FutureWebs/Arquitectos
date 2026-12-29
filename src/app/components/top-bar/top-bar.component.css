@@ -39,3 +39,11 @@
 .btn-glass.btn-menu:active:not(:disabled) {
   transform: scale(0.95);
 }
+
+
+/* Botón deshabilitado (Galería en pisos que no son E/PB/T, o durante
+   animaciones): se atenúa y no responde */
+button.btn-glass:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}

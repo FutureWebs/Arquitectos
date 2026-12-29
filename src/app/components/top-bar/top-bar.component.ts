@@ -14,7 +14,9 @@ export class TopBarComponent {
   @Input() mostrarMenuBtn: boolean = true;
   @Input() mostrarBackBtn: boolean = true;
   @Input() mostrarFullscreenBtn: boolean = true;
-  @Input() mostrarActionBtns: boolean = false; // Galería + Ubicación (solo en home/360)
+  @Input() mostrarActionBtns: boolean = false; // Ubicación (solo en home/360)
+  @Input() mostrarGaleriaBtn: boolean = false; // Galería (360 y pisos)
+  @Input() galeriaDeshabilitada: boolean = false; // Galería en pisos sin imágenes (E/PB/T)
   @Input() isBlocked: boolean = false; // Desactiva todos los botones (ej: durante animaciones)
   @Input() isFullscreen: boolean = false;
 

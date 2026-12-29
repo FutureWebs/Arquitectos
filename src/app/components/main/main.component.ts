@@ -108,6 +108,32 @@ export class MainComponent {
     'fotos/galeria-general/alto p ia 2-expanded.webp'
   ];
 
+  /** Lista que muestra el carrusel de Galería (la general o la del piso actual). */
+  imagenesGaleria = signal<string[]>(this.imagenesRender);
+
+  /** Los pisos con Galería propia son E, PB y T (no T2 ni los numéricos). */
+  esPisoConGaleria(): boolean {
+    const nombre = this.pisoActual()?.nombre;
+    return nombre === 'E' || nombre === 'PB' || nombre === 'T';
+  }
+
+  /** Botón de Galería del top-bar: estando en un piso muestra las imágenes
+   *  de ESE piso (renders/E|PB|T vía data.json); en el360, las generales. */
+  abrirGaleria() {
+    if (this.estadoActual() === 'ADENTRO') {
+      this.imagenesGaleria.set(this.pisoActual()?.imagenes ?? []);
+    } else {
+      this.imagenesGaleria.set(this.imagenesRender);
+    }
+    this.galeriaAbierta.set(true);
+  }
+
+  /** Galería desde el menú lateral: siempre los renders generales. */
+  abrirGaleriaGeneral() {
+    this.imagenesGaleria.set(this.imagenesRender);
+    this.galeriaAbierta.set(true);
+  }
+
   // Tour 360 (menú hamburguesa) y videos del menú
   readonly imagenesTour360: string[] = [
     'fotos/tour360/Planta Monoambiaente.webp',
