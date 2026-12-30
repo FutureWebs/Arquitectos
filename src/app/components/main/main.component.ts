@@ -98,14 +98,15 @@ export class MainComponent {
   tourAbierto = signal<boolean>(false);
   videosAbiertos = signal<boolean>(false);
   readonly imagenesRender: string[] = [
-    'fotos/galeria-general/A-Render Principal Modificado (2).webp',
-    'fotos/galeria-general/B-Render Secundario Modificado (1).webp',
-    'fotos/galeria-general/C-Render Peatonal (1) (1).webp',
-    'fotos/galeria-general/Copia de D-Render Terraza (1) (1).webp',
-    'fotos/galeria-general/Copia de F-Render Interiro Quincho (1) (1).webp',
-    'fotos/galeria-general/AP-IMG-3-v2-FULL-SIZE.webp',
-    'fotos/galeria-general/T4 004 (1) (1).webp',
-    'fotos/galeria-general/alto p ia 2-expanded.webp'
+    'fotos/galeria-general/galeria_1.png',
+    'fotos/galeria-general/galeria_1.jpg',
+    'fotos/galeria-general/galeria_2.jpg',
+    'fotos/galeria-general/galeria_3.jpg',
+    'fotos/galeria-general/galeria_4.jpg',
+    'fotos/galeria-general/galeria_5.jpg',
+    'fotos/galeria-general/galeria_6.jpg',
+    'fotos/galeria-general/galeria_7.jpg',
+    'fotos/galeria-general/galeria_8.jpg',
   ];
 
   /** Lista que muestra el carrusel de Galería (la general o la del piso actual). */

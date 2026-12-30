@@ -111,18 +111,18 @@ export class ThemeService {
   private applyThemeDOM(theme: Theme) {
     document.body.classList.remove('theme-light', 'theme-dark');
     document.body.classList.add(`theme-${theme}`);
-    localStorage.setItem(this.themeKey, theme);
+    sessionStorage.setItem(this.themeKey, theme);
     this.currentTheme.set(theme);
   }
 
   loadTheme() {
     if (!isPlatformBrowser(this.platformId)) return;
-    const theme = (localStorage.getItem(this.themeKey) as Theme) || 'light';
+    const theme = (sessionStorage.getItem(this.themeKey) as Theme) || 'light';
     this.setTheme(theme, { animate: false });
   }
 
   get current(): Theme {
     if (!isPlatformBrowser(this.platformId)) return 'light';
-    return (localStorage.getItem(this.themeKey) as Theme) || 'light';
+    return (sessionStorage.getItem(this.themeKey) as Theme) || 'light';
   }
 }
