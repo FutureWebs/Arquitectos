@@ -1,6 +1,17 @@
-import {Component, Input, Output, EventEmitter, ElementRef, ViewChild, SimpleChanges, signal} from '@angular/core';
+import {
+  Component,
+  Input,
+  Output,
+  EventEmitter,
+  ElementRef,
+  ViewChild,
+  SimpleChanges,
+  signal,
+  inject, computed
+} from '@angular/core';
 import {Apartment, Floor} from '../../models/building.models';
 import {MatIconModule} from '@angular/material/icon';
+import {ThemeService} from '../../services/theme.service';
 
 @Component({
   selector: 'app-edificio-overlay',
@@ -10,6 +21,8 @@ import {MatIconModule} from '@angular/material/icon';
   styleUrls: ['./edificio-overlay.component.css']
 })
 export class EdificioOverlay {
+  private themeService = inject(ThemeService);
+
   @Input({ required: true }) floorData!: Floor;
   @Input({ required: true }) listaPisos: Floor[] = [];
   @Input() isVisible = false;
@@ -31,6 +44,7 @@ export class EdificioOverlay {
     if (changes['floorData']) {
       const prev: Floor | undefined = changes['floorData'].previousValue;
       const curr: Floor | undefined = changes['floorData'].currentValue;
+      this.floorDataSignal.set(curr ?? null);
 
       if (curr && prev && prev.nivel !== curr.nivel && this.isVisible) {
         this.triggerFloorFlash();
@@ -91,6 +105,27 @@ export class EdificioOverlay {
         });
       }, 60);
     }
+  }
+
+  private floorDataSignal = signal<Floor | null>(null);
+  planoFondoSrc = computed(() => {
+    const floor = this.floorDataSignal() ?? this.floorData;
+    const raw = floor?.planoFondoSvg ?? '';
+    const baseName = this.extraerNombreBase(raw); // "Piso_17"
+    if (!baseName) return raw;
+
+    const isDark = this.themeService.currentTheme() === 'dark';
+    return isDark
+      ? `fotos/Satelital/plantasNoche/${baseName}.jpg`
+      : `fotos/Satelital/plantasDia/${baseName}.jpg`;
+  });
+
+  private extraerNombreBase(ruta: string): string {
+    const sinQuery = ruta.split('?')[0];
+    const ultimoSlash = sinQuery.lastIndexOf('/');
+    const archivo = ultimoSlash >= 0 ? sinQuery.slice(ultimoSlash + 1) : sinQuery;
+    const ultimoPunto = archivo.lastIndexOf('.');
+    return ultimoPunto > 0 ? archivo.slice(0, ultimoPunto) : archivo;
   }
 
 }

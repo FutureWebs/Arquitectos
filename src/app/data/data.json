@@ -6,7 +6,7 @@
       {
         "nivel": 0,
         "nombre": "E",
-        "planoFondoSvg": "fotos/Satelital/webp/Estacionamiento.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00023.webp",
         "imagenes": [
           "fotos/renders/E/Render/07_Sum.jpg",
           "fotos/renders/E/Render/08_Gym.jpg"
@@ -22,7 +22,7 @@
       {
         "nivel": 1,
         "nombre": "PB",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_00.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00022.webp",
         "imagenes": [
           "fotos/renders/PB/Render/04_Ingreso.jpg",
           "fotos/renders/PB/Render/05_Lobby.jpg",
@@ -39,7 +39,7 @@
       {
         "nivel": 2,
         "nombre": "1",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_01.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00021.webp",
         "apartamentos": [
           {
             "id": "P1-Apto-11",
@@ -476,7 +476,7 @@
       {
         "nivel": 3,
         "nombre": "2",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_02.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00020.webp",
         "apartamentos": [
           {
             "id": "P2-Apto-11",
@@ -915,7 +915,7 @@
       {
         "nivel": 4,
         "nombre": "3",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_03.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00019.webp",
         "apartamentos": [
           {
             "id": "P3-Apto-11",
@@ -1352,7 +1352,7 @@
       {
         "nivel": 5,
         "nombre": "4",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_04.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00018.webp",
         "apartamentos": [
           {
             "id": "P4-Apto-11",
@@ -1789,7 +1789,7 @@
       {
         "nivel": 6,
         "nombre": "5",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_05.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00017.webp",
         "apartamentos": [
           {
             "id": "P5-Apto-11",
@@ -2226,7 +2226,7 @@
       {
         "nivel": 7,
         "nombre": "6",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_05.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00016.webp",
         "apartamentos": [
           {
             "id": "P6-Apto-11",
@@ -2663,7 +2663,7 @@
       {
         "nivel": 8,
         "nombre": "7",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_07.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00015.webp",
         "apartamentos": [
           {
             "id": "P7-Apto-5",
@@ -2858,7 +2858,7 @@
       {
         "nivel": 9,
         "nombre": "8",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_08.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00014.webp",
         "apartamentos": [
           {
             "id": "P8-Apto-5",
@@ -3055,7 +3055,7 @@
       {
         "nivel": 10,
         "nombre": "9",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_09.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00013.webp",
         "apartamentos": [
           {
             "id": "P9-Apto-5",
@@ -3252,7 +3252,7 @@
       {
         "nivel": 11,
         "nombre": "10",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_10.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00012.webp",
         "apartamentos": [
           {
             "id": "P10-Apto-5",
@@ -3449,7 +3449,7 @@
       {
         "nivel": 12,
         "nombre": "11",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_11.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00011.webp",
         "apartamentos": [
           {
             "id": "P11-Apto-5",
@@ -3646,7 +3646,7 @@
       {
         "nivel": 13,
         "nombre": "12",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_12.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00010.webp",
         "apartamentos": [
           {
             "id": "P12-Apto-5",
@@ -3843,7 +3843,7 @@
       {
         "nivel": 14,
         "nombre": "13",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_13.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00009.webp",
         "apartamentos": [
           {
             "id": "P13-Apto-5",
@@ -4040,7 +4040,7 @@
       {
         "nivel": 15,
         "nombre": "14",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_14.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00008.webp",
         "apartamentos": [
           {
             "id": "P14-Apto-5",
@@ -4237,7 +4237,7 @@
       {
         "nivel": 16,
         "nombre": "15",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_15.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00007.webp",
         "apartamentos": [
           {
             "id": "P15-Apto-5",
@@ -4434,7 +4434,7 @@
       {
         "nivel": 17,
         "nombre": "16",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_16.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00006.webp",
         "apartamentos": [
           {
             "id": "P16-Apto-5",
@@ -4631,7 +4631,7 @@
       {
         "nivel": 18,
         "nombre": "17",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_17.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00005.webp",
         "apartamentos": [
           {
             "id": "P17-Apto-5",
@@ -4828,7 +4828,7 @@
       {
         "nivel": 19,
         "nombre": "18",
-        "planoFondoSvg": "fotos/Satelital/webp/Piso_17.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00004.webp",
         "apartamentos": [
           {
             "id": "P18-Apto-5",
@@ -5023,9 +5023,601 @@
         ]
       },
       {
+        "nivel": 20,
+        "nombre": "19",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00003.webp",
+        "apartamentos": [
+          {
+            "id": "P19-Apto-5",
+            "svgPathCode": "M462,270 L755,270 L755,470 L462,470 Z",
+            "badgeCoords": { "x": 608, "y": 368 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-5",
+              "edificio": "Torre A",
+              "piso": "19",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (5).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 4_8-21/index.html"
+            }
+          },
+          {
+            "id": "P19-Apto-6",
+            "svgPathCode": "M755,246 L949,246 L949,470 L755,470 Z",
+            "badgeCoords": { "x": 852, "y": 358 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-6",
+              "edificio": "Torre A",
+              "piso": "19",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (6).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P19-Apto-7",
+            "svgPathCode": "M949,245 L1144,245 L1144,470 L949,470 Z",
+            "badgeCoords": { "x": 1046, "y": 357 },
+            "estado": "RESERVADO",
+            "disponibilidadText": "Reservado",
+            "datosEstaticos": {
+              "titulo": "Apto-7",
+              "edificio": "Torre A",
+              "piso": "19",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (7).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P19-Apto-4",
+            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "badgeCoords": { "x": 601, "y": 640 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-4",
+              "edificio": "Torre A",
+              "piso": "19",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (4).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 4_8-21/index.html"
+            }
+          },
+          {
+            "id": "P19-Apto-3",
+            "svgPathCode": "M 751 509 L 949 509 L 949 742 L 753 742 Z",
+            "badgeCoords": { "x": 850, "y": 650 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-3",
+              "edificio": "Torre A",
+              "piso": "19",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (3).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P19-Apto-2",
+            "svgPathCode": "M 949 509 L 1147 509 L 1145 745 L 949 744 Z",
+            "badgeCoords": { "x": 1048, "y": 650 },
+            "estado": "VENDIDO",
+            "disponibilidadText": "Vendido",
+            "datosEstaticos": {
+              "titulo": "Apto-2",
+              "edificio": "Torre A",
+              "piso": "19",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (2).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P19-Apto-1",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "badgeCoords": { "x": 1296, "y": 640 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-1",
+              "edificio": "Torre A",
+              "piso": "19",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R3.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R4.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (1).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 1_8-21/index.html"
+            }
+          }
+        ]
+      },
+      {
+        "nivel": 21,
+        "nombre": "20",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00002.webp",
+        "apartamentos": [
+          {
+            "id": "P20-Apto-5",
+            "svgPathCode": "M462,270 L755,270 L755,470 L462,470 Z",
+            "badgeCoords": { "x": 608, "y": 368 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-5",
+              "edificio": "Torre A",
+              "piso": "20",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (5).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 4_8-21/index.html"
+            }
+          },
+          {
+            "id": "P20-Apto-6",
+            "svgPathCode": "M755,246 L949,246 L949,470 L755,470 Z",
+            "badgeCoords": { "x": 852, "y": 358 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-6",
+              "edificio": "Torre A",
+              "piso": "20",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (6).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P20-Apto-7",
+            "svgPathCode": "M949,245 L1144,245 L1144,470 L949,470 Z",
+            "badgeCoords": { "x": 1046, "y": 357 },
+            "estado": "RESERVADO",
+            "disponibilidadText": "Reservado",
+            "datosEstaticos": {
+              "titulo": "Apto-7",
+              "edificio": "Torre A",
+              "piso": "20",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (7).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P20-Apto-4",
+            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "badgeCoords": { "x": 601, "y": 640 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-4",
+              "edificio": "Torre A",
+              "piso": "20",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (4).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 4_8-21/index.html"
+            }
+          },
+          {
+            "id": "P20-Apto-3",
+            "svgPathCode": "M 751 509 L 949 509 L 949 742 L 753 742 Z",
+            "badgeCoords": { "x": 850, "y": 650 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-3",
+              "edificio": "Torre A",
+              "piso": "20",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (3).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P20-Apto-2",
+            "svgPathCode": "M 949 509 L 1147 509 L 1145 745 L 949 744 Z",
+            "badgeCoords": { "x": 1048, "y": 650 },
+            "estado": "VENDIDO",
+            "disponibilidadText": "Vendido",
+            "datosEstaticos": {
+              "titulo": "Apto-2",
+              "edificio": "Torre A",
+              "piso": "20",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (2).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P20-Apto-1",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "badgeCoords": { "x": 1296, "y": 640 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-1",
+              "edificio": "Torre A",
+              "piso": "20",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R3.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R4.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (1).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 1_8-21/index.html"
+            }
+          }
+        ]
+      },
+      {
+        "nivel": 22,
+        "nombre": "21",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00001.webp",
+        "apartamentos": [
+          {
+            "id": "P21-Apto-5",
+            "svgPathCode": "M462,270 L755,270 L755,470 L462,470 Z",
+            "badgeCoords": { "x": 608, "y": 368 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-5",
+              "edificio": "Torre A",
+              "piso": "21",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (5).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 4_8-21/index.html"
+            }
+          },
+          {
+            "id": "P21-Apto-6",
+            "svgPathCode": "M755,246 L949,246 L949,470 L755,470 Z",
+            "badgeCoords": { "x": 852, "y": 358 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-6",
+              "edificio": "Torre A",
+              "piso": "21",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (6).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P21-Apto-7",
+            "svgPathCode": "M949,245 L1144,245 L1144,470 L949,470 Z",
+            "badgeCoords": { "x": 1046, "y": 357 },
+            "estado": "RESERVADO",
+            "disponibilidadText": "Reservado",
+            "datosEstaticos": {
+              "titulo": "Apto-7",
+              "edificio": "Torre A",
+              "piso": "21",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (7).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P21-Apto-4",
+            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "badgeCoords": { "x": 601, "y": 640 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-4",
+              "edificio": "Torre A",
+              "piso": "21",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (4-5) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (4).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 4_8-21/index.html"
+            }
+          },
+          {
+            "id": "P21-Apto-3",
+            "svgPathCode": "M 751 509 L 949 509 L 949 742 L 753 742 Z",
+            "badgeCoords": { "x": 850, "y": 650 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-3",
+              "edificio": "Torre A",
+              "piso": "21",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (3).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P21-Apto-2",
+            "svgPathCode": "M 949 509 L 1147 509 L 1145 745 L 949 744 Z",
+            "badgeCoords": { "x": 1048, "y": 650 },
+            "estado": "VENDIDO",
+            "disponibilidadText": "Vendido",
+            "datosEstaticos": {
+              "titulo": "Apto-2",
+              "edificio": "Torre A",
+              "piso": "21",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (2-3-6-7) R3.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (2).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 2_8-21/index.html"
+            }
+          },
+          {
+            "id": "P21-Apto-1",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "badgeCoords": { "x": 1296, "y": 640 },
+            "estado": "DISPONIBLE",
+            "disponibilidadText": "Disponible",
+            "datosEstaticos": {
+              "titulo": "Apto-1",
+              "edificio": "Torre A",
+              "piso": "21",
+              "tipologia": "Tipología Pequeño",
+              "metrosCuadrados": 45,
+              "banios": 1,
+              "dormitorios": 1,
+              "lavadero": true,
+              "balcon": true,
+              "cochera": false,
+              "fotoTitulo": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1600",
+              "imagenes": [
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R1.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R2.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R3.webp",
+                "fotos/renders/Pisos 8 - 21/Render/P8-21 (1) R4.webp"
+              ],
+              "plano": "fotos/renders/Pisos 8 - 21/Planos/P8-21 (1).webp",
+              "planta3D": "fotos/renders/Pisos 8 - 21/Recorrido3D/Dpto 1_8-21/index.html"
+            }
+          }
+        ]
+      },
+
+      {
         "nivel": 23,
         "nombre": "T",
-        "planoFondoSvg": "fotos/Satelital/webp/Top_01.webp",
+        "planoFondoSvg": "fotos/Satelital/webp/04_Planta_00000.webp",
         "imagenes": [
           "fotos/renders/T/Render/01_Aerea Diurna.jpg",
           "fotos/renders/T/Render/02_Aerea Nocturna.png",
