@@ -31,14 +31,30 @@
           }
         }
 
-        <!-- Zona cliqueable de pisos especiales (E/PB/T): abre el modal del piso.
-             Igual que los deptos: path en coordenadas de la imagen (1920×1080), sin transform. -->
+        <!-- Zona de pisos especiales (E/PB/T): al tocarla abre el recorrido 360 -->
         @if (floorData.zonaSvg) {
           <path class="apto-path"
                 [attr.d]="floorData.zonaSvg.d"
-                (click)="zonaPisoClick.emit()" />
+                role="button"
+                aria-label="Abrir recorrido 360"
+                (click)="abrirRecorrido360()" />
         }
       </svg>
+    }
+
+    <!-- Icono360 decorativo en el medio de la zona (el clic lo absorbe el
+         path de abajo, que es el que abre el recorrido) -->
+    @if (floorData.zonaSvg && floorData.planta3D) {
+      <div class="btn-glass btn-zona-360"
+           [style.left.%]="zonaCentroXPct"
+           [style.top.%]="zonaCentroYPct"
+           aria-hidden="true">
+        <svg class="icono-360" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 16h4v4"/>
+          <path d="M19.458 11.042c.86-2.366.722-4.58-.6-5.9c-2.272-2.274-7.185-1.045-10.973 2.743s-5.017 8.701-2.744 10.974c2.227 2.226 6.987 1.093 10.74-2.515"/>
+        </svg>
+      </div>
     }
 
 
@@ -61,3 +77,13 @@
     }
   </div>
 </div>
+
+<!-- Recorrido 360/3D del piso: iframe a pantalla completa (mismo modal que los deptos) -->
+@if (recorridoAbierto) {
+  <div class="recorrido3d-overlay">
+    <button class="btn-cerrar-recorrido" (click)="cerrarRecorrido360()" aria-label="Cerrar recorrido">
+      <mat-icon>close</mat-icon>
+    </button>
+    <iframe [src]="planta3DSegura" title="Recorrido 3D" allowfullscreen allow="fullscreen"></iframe>
+  </div>
+}

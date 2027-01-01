@@ -241,3 +241,60 @@
   -webkit-backdrop-filter: blur(2px);
   transition: opacity 55ms ease-in, backdrop-filter 55ms ease-in, -webkit-backdrop-filter 55ms ease-in;
 }
+
+/* --- ICONO 360 EN EL MEDIO DE LA ZONA (E/PB/T) --- */
+/* Icono (no botón): cuadradito un poco más grande que los botones redondos,
+   conserva el fondo oscuro/borde de .btn-glass pero no intercepta los clics
+   (los absorbe el path de la zona, que es el que abre el recorrido).
+   El centrado es por margen (no transform) para no chocar con nada. */
+.btn-zona-360 {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  margin: -28px 0 0 -28px; /* mitad de 56px */
+}
+
+.icono-360 {
+  width: 30px;
+  height: 30px;
+}
+
+/* --- MODAL DEL RECORRIDO 360/3D DEL PISO (iframe a pantalla completa) --- */
+.recorrido3d-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+}
+.recorrido3d-overlay iframe {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.btn-cerrar-recorrido {
+  position: absolute;
+  top: 12px;
+  left: 12px; /* esquina izquierda (igual que en info-card) */
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: rgba(11, 14, 19, 0.85);
+  color: var(--color-text);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-cerrar-recorrido:hover {
+  background: var(--color-gold-soft);
+  color: var(--color-gold);
+}

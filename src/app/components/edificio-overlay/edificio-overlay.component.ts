@@ -11,6 +11,7 @@ import {
 } from '@angular/core';
 import {Apartment, Floor} from '../../models/building.models';
 import {MatIconModule} from '@angular/material/icon';
+import {DomSanitizer, SafeResourceUrl} from '@angular/platform-browser';
 import {ThemeService} from '../../services/theme.service';
 
 @Component({
@@ -45,6 +46,7 @@ export class EdificioOverlay {
       const prev: Floor | undefined = changes['floorData'].previousValue;
       const curr: Floor | undefined = changes['floorData'].currentValue;
       this.floorDataSignal.set(curr ?? null);
+      this.calcularZonaCentro(curr);
 
       if (curr && prev && prev.nivel !== curr.nivel && this.isVisible) {
         this.triggerFloorFlash();
@@ -82,10 +84,64 @@ export class EdificioOverlay {
     return this.listaPisos.slice().reverse().slice(1);
   }
 
-  /** Salida de clic en la zona de un piso especial (E/PB/T) → modal de piso.
-   *  El path de `zonaSvg.d` ya viene en coordenadas de la imagen (1920×1080),
-   *  igual que `svgPathCode` de los deptos: no hace falta transform. */
-  @Output() zonaPisoClick = new EventEmitter<void>();
+  /** Icono360 en el medio de la zona (E/PB/T): abre directo el recorrido del piso. */
+  recorridoAbierto = false;
+  planta3DSegura: SafeResourceUrl | null = null;
+  private sanitizer = inject(DomSanitizer);
+
+  /** Centro de la zona cliqueable en % del lienzo 1920×1080 (para el icono360). */
+  zonaCentroXPct = 50;
+  zonaCentroYPct = 50;
+
+  abrirRecorrido360() {
+    const url = this.floorData.planta3D;
+    if (!url) return;
+    this.planta3DSegura = this.sanitizer.bypassSecurityTrustResourceUrl(url);
+    this.recorridoAbierto = true;
+  }
+
+  cerrarRecorrido360() {
+    this.recorridoAbierto = false;
+  }
+
+  /** Centro del bbox de `zonaSvg.d` (coords de imagen 1920×1080) en %. */
+  private calcularZonaCentro(piso: Floor | undefined) {
+    const d = piso?.zonaSvg?.d;
+    if (!d) {
+      this.zonaCentroXPct = 50;
+      this.zonaCentroYPct = 50;
+      return;
+    }
+    const toks = d.match(/[MLHVZ]|-?\d*\.?\d+/gi) ?? [];
+    let cmd = '', x = 0, y = 0, i = 0;
+    let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    const marcar = (px: number, py: number) => {
+      minX = Math.min(minX, px); maxX = Math.max(maxX, px);
+      minY = Math.min(minY, py); maxY = Math.max(maxY, py);
+    };
+    while (i < toks.length) {
+      if (/[MLHVZ]/i.test(toks[i])) {
+        cmd = toks[i].toUpperCase(); i++;
+        if (cmd === 'Z') continue;
+      }
+      if (cmd === 'M' || cmd === 'L') {
+        x = parseFloat(toks[i]); y = parseFloat(toks[i + 1]); i += 2; marcar(x, y);
+      } else if (cmd === 'H') {
+        x = parseFloat(toks[i]); i++; marcar(x, y);
+      } else if (cmd === 'V') {
+        y = parseFloat(toks[i]); i++; marcar(x, y);
+      } else {
+        i++;
+      }
+    }
+    if (!isFinite(minX)) {
+      this.zonaCentroXPct = 50;
+      this.zonaCentroYPct = 50;
+      return;
+    }
+    this.zonaCentroXPct = ((minX + maxX) / 2 / 1920) * 100;
+    this.zonaCentroYPct = ((minY + maxY) / 2 / 1080) * 100;
+  }
 
   deptoNumero(apto: Apartment): string {
     return apto.id.split('-Apto-')[1] || apto.id;

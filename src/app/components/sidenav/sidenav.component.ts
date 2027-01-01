@@ -14,8 +14,6 @@ export class SidenavComponent {
   @Input() enInicio: boolean = false;
   @Output() closeSidenav = new EventEmitter<void>();
   @Output() galleryClicked = new EventEmitter<void>();
-  @Output() tourClicked = new EventEmitter<void>();
-  @Output() videosClicked = new EventEmitter<void>();
   @Output() inicioClicked = new EventEmitter<void>();
 
   ubicacionUrl = 'https://maps.app.goo.gl/N3P3VjhsurUdVeBo8';
@@ -36,16 +34,6 @@ export class SidenavComponent {
   onGaleria() {
     this.close();
     this.galleryClicked.emit();
-  }
-
-  onTour360() {
-    this.close();
-    this.tourClicked.emit();
-  }
-
-  onVideos() {
-    this.close();
-    this.videosClicked.emit();
   }
 
   goToLogin() {

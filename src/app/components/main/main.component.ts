@@ -95,8 +95,6 @@ export class MainComponent {
 
   // Carrusel de renders (botón Galería)
   galeriaAbierta = signal<boolean>(false);
-  tourAbierto = signal<boolean>(false);
-  videosAbiertos = signal<boolean>(false);
   readonly imagenesRender: string[] = [
     'fotos/galeria-general/galeria_1.png',
     'fotos/galeria-general/galeria_1.jpg',
@@ -134,26 +132,6 @@ export class MainComponent {
     this.imagenesGaleria.set(this.imagenesRender);
     this.galeriaAbierta.set(true);
   }
-
-  // Tour 360 (menú hamburguesa) y videos del menú
-  readonly imagenesTour360: string[] = [
-    'fotos/tour360/Planta Monoambiaente.webp',
-    'fotos/tour360/Planta Monoambiaente_A01.webp',
-    'fotos/tour360/Planta Monoambiaente_B01.webp',
-    'fotos/tour360/Planta Dpto 1 Dormitorio_A01.webp',
-    'fotos/tour360/Planta Dpto 1 Dormitorio_A02.webp',
-    'fotos/tour360/Planta Dpto 2 Dormitorios A01.webp',
-    'fotos/tour360/Planta Dpto 2 Dormitorios A02.webp',
-    'fotos/tour360/Planta Dpto 2 Dormitorios_B01.webp',
-    'fotos/tour360/Planta Dpto 2 Dormitorios_B02.webp'
-  ];
-
-  readonly videosMenu: string[] = [
-    'videos/videos-menu/ALTO PANORAMA T4 ANIMACION.mp4',
-    'videos/videos-menu/ALTO PANORAMA T4 ANIMACION VERTICAL.mp4',
-    'videos/videos-menu/Alto Panorama - video showroom (2).mp4'
-  ];
-
 
   private get esTemaOscuro(): boolean {
     return this.themeService.currentTheme() === 'dark';
