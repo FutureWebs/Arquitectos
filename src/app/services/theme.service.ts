@@ -21,6 +21,7 @@ export class ThemeService {
   constructor(@Inject(PLATFORM_ID) private platformId: Object) {
     this.translate.addLangs(['es', 'en']);
     this.initializeLanguage();
+    this.loadTheme();
   }
 
   /**
@@ -115,14 +116,22 @@ export class ThemeService {
     this.currentTheme.set(theme);
   }
 
+  /**
+   * Al cargar/recargar la página se arranca SIEMPRE en Día (no se arrastra la
+   * sesión nocturna) y se deja guardado 'light' en sessionStorage, para que el
+   * botón del top-bar muestre la opción de "modo noche" y no se dispare una
+   * animación de cambio de tema inexistente (Día→Día).
+   */
   loadTheme() {
     if (!isPlatformBrowser(this.platformId)) return;
-    const theme = (sessionStorage.getItem(this.themeKey) as Theme) || 'light';
-    this.setTheme(theme, { animate: false });
+    this.setTheme('light', { animate: false });
   }
 
   get current(): Theme {
     if (!isPlatformBrowser(this.platformId)) return 'light';
-    return (sessionStorage.getItem(this.themeKey) as Theme) || 'light';
+    // Refleja el tema REALMENTE aplicado (la señal), no sessionStorage: si no,
+    // tras recargar podía quedar 'dark' guardado mientras el DOM estaba en
+    // 'light' y el botón apuntaba al tema equivocado.
+    return this.currentTheme();
   }
 }
