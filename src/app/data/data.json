@@ -2687,7 +2687,7 @@
                 "fotos/renders/Piso 7/Render/P7 (4-5) R1.webp",
                 "fotos/renders/Piso 7/Render/P7 (4-5) R2.webp"
               ],
-              "plano": "fotos/renders/Piso 7/Planos/P7 (4-5).jpg",
+              "plano": "fotos/renders/Piso 7/Planos/P7 (5).webp",
               "planta3D": "fotos/renders/Piso 7/Recorrido3D/Dpto 4_7/index.html"
             }
           },
@@ -2714,7 +2714,7 @@
                 "fotos/renders/Piso 7/Render/P7 (2-3-6-7) R2.webp",
                 "fotos/renders/Piso 7/Render/P7 (2-3-6-7) R3.webp"
               ],
-              "plano": "fotos/renders/Piso 7/Planos/P7 (2-3-6-7).jpg",
+              "plano": "fotos/renders/Piso 7/Planos/P7 (6).webp",
               "planta3D": "fotos/renders/Piso 7/Recorrido3D/Dpto 2_7/index.html"
             }
           },
@@ -2741,7 +2741,7 @@
                 "fotos/renders/Piso 7/Render/P7 (2-3-6-7) R2.webp",
                 "fotos/renders/Piso 7/Render/P7 (2-3-6-7) R3.webp"
               ],
-              "plano": "fotos/renders/Piso 7/Planos/P7 (2-3-6-7).jpg",
+              "plano": "fotos/renders/Piso 7/Planos/P7 (7).webp",
               "planta3D": "fotos/renders/Piso 7/Recorrido3D/Dpto 2_7/index.html"
             }
           },
@@ -2767,7 +2767,7 @@
                 "fotos/renders/Piso 7/Render/P7 (4-5) R1.webp",
                 "fotos/renders/Piso 7/Render/P7 (4-5) R2.webp"
               ],
-              "plano": "fotos/renders/Piso 7/Planos/P7 (4-5).jpg",
+              "plano": "fotos/renders/Piso 7/Planos/P7 (4).webp",
               "planta3D": "fotos/renders/Piso 7/Recorrido3D/Dpto 4_7/index.html"
             }
           },
@@ -2794,7 +2794,7 @@
                 "fotos/renders/Piso 7/Render/P7 (2-3-6-7) R2.webp",
                 "fotos/renders/Piso 7/Render/P7 (2-3-6-7) R3.webp"
               ],
-              "plano": "fotos/renders/Piso 7/Planos/P7 (2-3-6-7).jpg",
+              "plano": "fotos/renders/Piso 7/Planos/P7 (3).webp",
               "planta3D": "fotos/renders/Piso 7/Recorrido3D/Dpto 2_7/index.html"
             }
           },
@@ -2821,7 +2821,7 @@
                 "fotos/renders/Piso 7/Render/P7 (2-3-6-7) R2.webp",
                 "fotos/renders/Piso 7/Render/P7 (2-3-6-7) R3.webp"
               ],
-              "plano": "fotos/renders/Piso 7/Planos/P7 (2-3-6-7).jpg",
+              "plano": "fotos/renders/Piso 7/Planos/P7 (2).webp",
               "planta3D": "fotos/renders/Piso 7/Recorrido3D/Dpto 2_7/index.html"
             }
           },
@@ -2849,7 +2849,7 @@
                 "fotos/renders/Piso 7/Render/P7 (1) R3.webp",
                 "fotos/renders/Piso 7/Render/P7 (1) R4.webp"
               ],
-              "plano": "fotos/renders/Piso 7/Planos/P7 (1).jpg",
+              "plano": "fotos/renders/Piso 7/Planos/P7 (1).webp",
               "planta3D": "fotos/renders/Piso 7/Recorrido3D/Dpto 1_7/index.html"
             }
           }
@@ -2943,7 +2943,7 @@
           },
           {
             "id": "P8-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3024,7 +3024,7 @@
           },
           {
             "id": "P8-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3140,7 +3140,7 @@
           },
           {
             "id": "P9-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3221,7 +3221,7 @@
           },
           {
             "id": "P9-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3337,7 +3337,7 @@
           },
           {
             "id": "P10-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3418,7 +3418,7 @@
           },
           {
             "id": "P10-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3534,7 +3534,7 @@
           },
           {
             "id": "P11-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3615,7 +3615,7 @@
           },
           {
             "id": "P11-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3731,7 +3731,7 @@
           },
           {
             "id": "P12-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3812,7 +3812,7 @@
           },
           {
             "id": "P12-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -3928,7 +3928,7 @@
           },
           {
             "id": "P13-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4009,7 +4009,7 @@
           },
           {
             "id": "P13-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4125,7 +4125,7 @@
           },
           {
             "id": "P14-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4206,7 +4206,7 @@
           },
           {
             "id": "P14-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4322,7 +4322,7 @@
           },
           {
             "id": "P15-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4403,7 +4403,7 @@
           },
           {
             "id": "P15-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4519,7 +4519,7 @@
           },
           {
             "id": "P16-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4600,7 +4600,7 @@
           },
           {
             "id": "P16-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4716,7 +4716,7 @@
           },
           {
             "id": "P17-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4797,7 +4797,7 @@
           },
           {
             "id": "P17-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4913,7 +4913,7 @@
           },
           {
             "id": "P18-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -4994,7 +4994,7 @@
           },
           {
             "id": "P18-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -5110,7 +5110,7 @@
           },
           {
             "id": "P19-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -5191,7 +5191,7 @@
           },
           {
             "id": "P19-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -5307,7 +5307,7 @@
           },
           {
             "id": "P20-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -5388,7 +5388,7 @@
           },
           {
             "id": "P20-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -5504,7 +5504,7 @@
           },
           {
             "id": "P21-Apto-4",
-            "svgPathCode": "M 452 509 L 751 509 L 751 741 L 452 741 Z",
+            "svgPathCode": "M 452 509 L 751 509 L 750 720 L 452 720 z",
             "badgeCoords": { "x": 601, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",
@@ -5585,7 +5585,7 @@
           },
           {
             "id": "P21-Apto-1",
-            "svgPathCode": "M 1147 509 L 1445 509 L 1445 745 L 1147 744 Z",
+            "svgPathCode": "M 1147 509 L 1445 509 L 1448 721 L 1148 720 Z",
             "badgeCoords": { "x": 1296, "y": 640 },
             "estado": "DISPONIBLE",
             "disponibilidadText": "Disponible",

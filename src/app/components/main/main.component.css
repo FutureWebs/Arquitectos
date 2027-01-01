@@ -151,18 +151,15 @@
 }
 
 /* --- ESTILOS DE BRANDING HERO --- */
-.hero-star-icon {
-  color: var(--color-gold);
-  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.5));
-  margin-bottom: 2px;
-  animation: pulseStar 3s ease-in-out infinite;
-}
-
+/* Título centrado con el botón hamburguesa: line-height = 44px (altura del
+   botón del top-bar). Con top:20px la caja cae en y[20,64] → centro y=42,
+   idéntico al del botón. La pill ALTO PANORAMA queda centrada debajo. */
 .hero-brand-title {
   color: var(--color-text);
-  font-size: 32px;
+  font-size: 26px;
   font-weight: 200;
   letter-spacing: 3px;
+  line-height: 44px;
   margin: 0;
   text-shadow: 0 2px 10px rgba(0,0,0,0.6);
 }
@@ -188,11 +185,6 @@
   font-weight: 300;
   text-shadow: 0 2px 6px rgba(0,0,0,0.6);
   margin: 0;
-}
-
-@keyframes pulseStar {
-  0%, 100% { transform: scale(1); opacity: 0.9; }
-  50% { transform: scale(1.08); opacity: 1; }
 }
 
 .center-overlay {
